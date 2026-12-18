@@ -135,4 +135,4 @@ Le dossier du projet contient les fichiers sources Java. Le fichier `GestionDesV
 
 **Fin du guide d'utilisation**
 
-Projet universitaire – GestionDesVelos by REFSI MERIEM 222231332501
+Projet universitaire – GestionDesVelos by REFSI MERIEM 
